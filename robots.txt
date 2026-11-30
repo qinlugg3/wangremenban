@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://qinlugg3.github.io/wangremenban/sitemap.xml
